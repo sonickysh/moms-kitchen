@@ -1,0 +1,261 @@
+{
+  "business": {
+    "name": "LA's Kitchen",
+    "tagline": "Homemade pasta, pansit & pinoy desserts",
+    "location": "Santo Tomas, Batangas",
+    "messengerPage": "lorrainealethea.robles",
+    "phone": "+639053904662",
+    "hours": "Daily, 8am to 6pm",
+    "leadTime": "Order 1 day ahead",
+    "delivery": "Pickup or delivery within Santo Tomas, Batangas",
+    "payments": ["GCash", "Maya", "Cash on pickup"]
+  },
+  "items": [
+    {
+      "id": "spaghetti", "name": "Spaghetti", "category": "pasta",
+      "description": "Sweet-style Filipino spaghetti, party favorite.",
+      "images": ["/images/spag.jpg"], "sizes": [
+                                { 
+                                    "label": "Tub", 
+                                    "price": 100 
+                                },
+                                { 
+                                    "label": "Small Bilao", 
+                                    "price": 350 
+                                },
+                                { 
+                                    "label": "Big Bilao", 
+                                    "price": 550
+                                }
+                             ],
+      "leadTime": "1 day", "allergens": ["dairy", "gluten"], "featured": true, "available": true
+    },
+    {
+      "id": "carbonara", "name": "Carbonara", "category": "pasta",
+      "description": "Creamy carbonara with bacon.",
+      "images": ["/images/carbo.jpeg"], "sizes": [
+                                { 
+                                    "label": "Tub", 
+                                    "price": 100 
+                                },
+                                { 
+                                    "label": "Small Bilao", 
+                                    "price": 350 
+                                },
+                                { 
+                                    "label": "Big Bilao", 
+                                    "price": 550
+                                }
+                             ],
+      "leadTime": "1 day", "allergens": ["dairy", "egg", "gluten"], "featured": false, "available": true
+    },
+    {
+      "id": "pesto", "name": "Pesto", "category": "pasta",
+      "description": "Basil pesto pasta.",
+      "images": ["/images/pesto.jpg"], "sizes": [
+                                { 
+                                    "label": "Tub", 
+                                    "price": 100 
+                                },
+                                { 
+                                    "label": "Small Bilao", 
+                                    "price": 350 
+                                },
+                                { 
+                                    "label": "Big Bilao", 
+                                    "price": 550
+                                }
+                             ],
+      "leadTime": "1 day", "allergens": ["nuts", "dairy", "gluten"], "featured": false, "available": true
+    },
+    {
+      "id": "pansit-bihon", "name": "Pansit Bihon", "category": "pinoy delicacies",
+      "description": "Classic stir-fried rice noodles.",
+      "images": ["/images/pansit.jpg"], "sizes": [
+                                { 
+                                    "label": "Tub", 
+                                    "price": 100 
+                                },
+                                { 
+                                    "label": "Small Bilao", 
+                                    "price": 350 
+                                },
+                                { 
+                                    "label": "Big Bilao", 
+                                    "price": 550
+                                }
+                             ],
+      "leadTime": "1 day", "allergens": ["shellfish"], "featured": true, "available": true
+    },
+    {
+      "id": "pansit-palabok", "name": "Pansit Palabok", "category": "pinoy delicacies",
+      "description": "Rice noodles in rich shrimp sauce.",
+      "images": ["/images/palabok.jpeg"], "sizes": [
+                                { 
+                                    "label": "Tub", 
+                                    "price": 100 
+                                },
+                                { 
+                                    "label": "Small Bilao", 
+                                    "price": 350 
+                                },
+                                { 
+                                    "label": "Big Bilao", 
+                                    "price": 550
+                                }
+                             ],
+      "leadTime": "1 day", "allergens": ["shrimp", "egg"], "featured": false, "available": true
+    },
+    {
+      "id": "lumpia", "name": "Lumpiang Sariwa", "category": "pinoy delicacies",
+      "description": "Filipino fresh spring roll with peanut sauce.",
+      "images": ["/images/lumpia.jpg"], "sizes": [
+                                { 
+                                    "label": "Tub", 
+                                    "price": 50
+                                }
+                             ],
+      "leadTime": "1 day", "allergens": ["peanuts", "egg"], "featured": false, "available": true
+    },
+    {
+      "id": "maja", "name": "Maja Blanca", "category": "pinoy delicacies",
+      "description": "Coconut pudding topped with lati.",
+      "images": ["/images/maja.jpg"], "sizes": [
+                                { 
+                                    "label": "Tub", 
+                                    "price": 50
+                                },
+                                { 
+                                    "label": "Small Bilao", 
+                                    "price": 350 
+                                },
+                                { 
+                                    "label": "Big Bilao", 
+                                    "price": 550
+                                }
+                             ],
+      "leadTime": "1 day", "allergens": ["shellfish", "egg"], "featured": false, "available": true
+    },
+    {
+      "id": "leche-flan", "name": "Leche Flan", "category": "dessert",
+      "description": "Silky caramel custard.",
+      "images": ["/images/lechef.jpg"], "sizes": [{ "label": "Tub", "price": 100 }],
+      "leadTime": "1 day", "allergens": ["egg", "dairy"], "featured": true, "available": true
+    },
+    {
+    "id": "puto",
+    "name": "Puto",
+    "category": "dessert",
+    "description": "Soft steamed rice cakes in three flavors.",
+    "images": ["/images/puto-cheese.jpg"],
+    "variants": [
+        {
+        "id": "cheese",
+        "name": "Cheese",
+        "image": "/images/puto.jpg",
+        "sizes": [
+            { "label": "10-pc Tub", "price": 50 },
+            { "label": "Small Bilao (50 pcs)", "price": 250 },
+            { "label": "Big Bilao (100 pcs)", "price": 500 }
+        ]
+        },
+        {
+        "id": "flan",
+        "name": "Flan Base",
+        "image": "/images/puto flan.jpg",
+        "sizes": [
+            { "label": "10-pc Tub", "price": 50 },
+            { "label": "Small Bilao (50 pcs)", "price": 250 },
+            { "label": "Big Bilao (100 pcs)", "price": 500 }
+        ]
+        },
+        {
+        "id": "salted-egg",
+        "name": "Salted Egg",
+        "image": "/images/puto.jpg",
+        "sizes": [
+            { "label": "10-pc Tub", "price": 50 },
+            { "label": "Small Bilao (50 pcs)", "price": 250 },
+            { "label": "Big Bilao (100 pcs)", "price": 500 }
+        ]
+        }
+    ],
+    "leadTime": "1 day",
+    "allergens": ["egg", "dairy"],
+    "featured": true,
+    "available": true
+    },
+    {
+      "id": "sapin-sapin", "name": "Sapin-Sapin", "category": "dessert",
+      "description": "Layered, chewy coconut rice cake.",
+      "images": ["/images/sapin.jpg"], "sizes": [
+            { 
+                "label": "10-pc Tub", 
+                "price": 50
+            }, 
+            { 
+                "label": "Small Bilao (50 pcs)", 
+                "price": 250 
+            },
+            { 
+                "label": "Big Bilao (100 pcs)", 
+                "price": 500
+            }] ,
+      "leadTime": "2 days", "allergens": [], "featured": false, "available": true
+    },
+    {
+      "id": "kutsinta", "name": "Kutsinta", "category": "dessert",
+      "description": "Brown rice cakes topped with grated coconut.",
+      "images": ["/images/kutsinta.jpg"], "sizes": [
+            { 
+                "label": "10-pc Tub", 
+                "price": 50
+            }, 
+            { 
+                "label": "Small Bilao (50 pcs)", 
+                "price": 250 
+            },
+            { 
+                "label": "Big Bilao (100 pcs)", 
+                "price": 500
+            }],
+      "leadTime": "1 day", "allergens": [], "featured": false, "available": true
+    },
+    {
+      "id": "pichipichi", "name": "Pichi-Pichi", "category": "dessert",
+      "description": "Cassava cakes rolled in cheese.",
+      "images": ["/images/pichi.jpg"], "sizes": [
+            { 
+                "label": "10-pc Tub", 
+                "price": 50
+            }, 
+            { 
+                "label": "Small Bilao (50 pcs)", 
+                "price": 250 
+            },
+            { 
+                "label": "Big Bilao (100 pcs)", 
+                "price": 500
+            }],
+      "leadTime": "1 day", "allergens": [], "featured": false, "available": true
+    },
+    {
+      "id": "sinukmani", "name": "Sinukmani", "category": "dessert",
+      "description": "Sweetened sticky rice.",
+      "images": ["/images/sinukmani.jpg"], "sizes": [
+            { 
+                "label": "10-pc Tub", 
+                "price": 50
+            }, 
+            { 
+                "label": "Small Bilao", 
+                "price": 250 
+            },
+            { 
+                "label": "Big Bilao", 
+                "price": 500
+            }],
+      "leadTime": "1 day", "allergens": [], "featured": false, "available": true
+    }
+  ]
+}
