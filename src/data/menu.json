@@ -4,7 +4,7 @@
     "tagline": "Homemade pasta, pansit & pinoy desserts",
     "location": "Santo Tomas, Batangas",
     "messengerPage": "lorrainealethea.robles",
-    "phone": "+639053904662",
+    "phone": "+6390102886271",
     "hours": "Daily, 8am to 6pm",
     "leadTime": "Order 1 day ahead",
     "delivery": "Pickup or delivery within Santo Tomas, Batangas",
@@ -21,11 +21,11 @@
                                 },
                                 { 
                                     "label": "Small Bilao", 
-                                    "price": 350 
+                                    "price": 650 
                                 },
                                 { 
                                     "label": "Big Bilao", 
-                                    "price": 550
+                                    "price": 1200
                                 }
                              ],
       "leadTime": "1 day", "allergens": ["dairy", "gluten"], "featured": true, "available": true
@@ -40,14 +40,14 @@
                                 },
                                 { 
                                     "label": "Small Bilao", 
-                                    "price": 350 
+                                    "price": 650 
                                 },
                                 { 
                                     "label": "Big Bilao", 
-                                    "price": 550
+                                    "price": 1200
                                 }
                              ],
-      "leadTime": "1 day", "allergens": ["dairy", "egg", "gluten"], "featured": false, "available": true
+      "leadTime": "1 day", "allergens": ["dairy"], "featured": false, "available": true
     },
     {
       "id": "pesto", "name": "Pesto", "category": "pasta",
@@ -59,11 +59,11 @@
                                 },
                                 { 
                                     "label": "Small Bilao", 
-                                    "price": 350 
+                                    "price": 650 
                                 },
                                 { 
                                     "label": "Big Bilao", 
-                                    "price": 550
+                                    "price": 1200
                                 }
                              ],
       "leadTime": "1 day", "allergens": ["nuts", "dairy", "gluten"], "featured": false, "available": true
@@ -78,14 +78,14 @@
                                 },
                                 { 
                                     "label": "Small Bilao", 
-                                    "price": 350 
+                                    "price": 650 
                                 },
                                 { 
                                     "label": "Big Bilao", 
-                                    "price": 550
+                                    "price": 1200
                                 }
                              ],
-      "leadTime": "1 day", "allergens": ["shellfish"], "featured": true, "available": true
+      "leadTime": "1 day", "allergens": [], "featured": true, "available": true
     },
     {
       "id": "pansit-palabok", "name": "Pansit Palabok", "category": "pinoy delicacies",
@@ -97,11 +97,11 @@
                                 },
                                 { 
                                     "label": "Small Bilao", 
-                                    "price": 350 
+                                    "price": 650 
                                 },
                                 { 
                                     "label": "Big Bilao", 
-                                    "price": 550
+                                    "price": 1200
                                 }
                              ],
       "leadTime": "1 day", "allergens": ["shrimp", "egg"], "featured": false, "available": true
@@ -112,7 +112,7 @@
       "images": ["/images/lumpia.jpg"], "sizes": [
                                 { 
                                     "label": "Tub", 
-                                    "price": 50
+                                    "price": 100
                                 }
                              ],
       "leadTime": "1 day", "allergens": ["peanuts", "egg"], "featured": false, "available": true
@@ -152,7 +152,7 @@
         {
         "id": "cheese",
         "name": "Cheese",
-        "image": "/images/puto.jpg",
+        "image": "/images/puto-cheese.jpg",
         "sizes": [
             { "label": "10-pc Tub", "price": 50 },
             { "label": "Small Bilao (50 pcs)", "price": 250 },
@@ -164,15 +164,15 @@
         "name": "Flan Base",
         "image": "/images/puto flan.jpg",
         "sizes": [
-            { "label": "10-pc Tub", "price": 50 },
-            { "label": "Small Bilao (50 pcs)", "price": 250 },
-            { "label": "Big Bilao (100 pcs)", "price": 500 }
+            { "label": "8-pc Tub", "price": 70 },
+            { "label": "Small Bilao (50 pcs)", "price": 350 },
+            { "label": "Big Bilao (100 pcs)", "price": 700 }
         ]
         },
         {
         "id": "salted-egg",
         "name": "Salted Egg",
-        "image": "/images/puto.jpg",
+        "image": "/images/puto-cheese.jpg",
         "sizes": [
             { "label": "10-pc Tub", "price": 50 },
             { "label": "Small Bilao (50 pcs)", "price": 250 },
@@ -191,15 +191,15 @@
       "images": ["/images/sapin.jpg"], "sizes": [
             { 
                 "label": "10-pc Tub", 
-                "price": 50
+                "price": 60
             }, 
             { 
                 "label": "Small Bilao (50 pcs)", 
-                "price": 250 
+                "price": 300 
             },
             { 
                 "label": "Big Bilao (100 pcs)", 
-                "price": 500
+                "price": 600
             }] ,
       "leadTime": "2 days", "allergens": [], "featured": false, "available": true
     },
@@ -245,15 +245,15 @@
       "images": ["/images/sinukmani.jpg"], "sizes": [
             { 
                 "label": "10-pc Tub", 
-                "price": 50
+                "price": 100
             }, 
             { 
                 "label": "Small Bilao", 
-                "price": 250 
+                "price": 500 
             },
             { 
                 "label": "Big Bilao", 
-                "price": 500
+                "price": 750
             }],
       "leadTime": "1 day", "allergens": [], "featured": false, "available": true
     }
