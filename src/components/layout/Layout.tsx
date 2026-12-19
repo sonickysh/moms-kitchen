@@ -13,11 +13,22 @@ const links = [
   { to: '/contact', label: 'Contact' },
 ];
 
-function ScrollToTop() {
+function ScrollManager() {
   const { pathname, hash } = useLocation();
+
   useEffect(() => {
-    if (!hash) window.scrollTo(0, 0);
+    if (!hash) {
+      window.scrollTo(0, 0);
+      return;
+    }
+    const id = decodeURIComponent(hash.slice(1));
+    // Wait a tick so the new page has rendered before looking for the element.
+    const t = window.setTimeout(() => {
+      document.getElementById(id)?.scrollIntoView({ block: 'start' });
+    }, 0);
+    return () => window.clearTimeout(t);
   }, [pathname, hash]);
+
   return null;
 }
 
@@ -35,7 +46,7 @@ export default function Layout() {
 
   return (
     <div className="min-h-screen pb-24 md:pb-0">
-      <ScrollToTop />
+      <ScrollManager />
 
       <header className="sticky top-0 z-30 border-b border-ink/10 bg-cream/95 backdrop-blur">
         <div className="mx-auto flex max-w-5xl items-center justify-between gap-4 px-4 py-2">
@@ -116,8 +127,7 @@ export default function Layout() {
         )}
       </header>
 
-      {/* Backdrop: tap anywhere outside the panel to close. Sits outside the header
-          because the header's backdrop-blur would otherwise trap a fixed child. */}
+      {/* Backdrop: tap anywhere outside the panel to close. */}
       {open && (
         <button
           type="button"

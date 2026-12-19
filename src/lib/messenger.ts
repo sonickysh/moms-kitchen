@@ -7,6 +7,11 @@ export const messengerUrl = `https://m.me/lorrainealethea.robles/`;
 export const telUrl = `tel:${business.phone}`;
 export const smsUrl = `sms:${business.phone}`;
 
+/** Messenger link that tries to prefill the chat box with the given message. */
+export function messengerUrlWithText(message: string): string {
+  return `${messengerUrl}?text=${encodeURIComponent(message)}`;
+}
+
 export function buildOrderMessage(item: Item, variant?: Variant, size?: Size): string {
   const name = variant ? `${item.name} (${variant.name})` : item.name;
   const sizePart = size ? ` - ${size.label}` : '';
@@ -23,20 +28,6 @@ export function buildOrderMessage(item: Item, variant?: Variant, size?: Size): s
 
 export function buildAskMessage(item: Item): string {
   return `Hi! Is ${item.name} available? `;
-}
-
-/** Copies the message, then opens Messenger. Returns true if the copy was attempted. */
-export function openMessengerWith(message: string): boolean {
-  let copied = false;
-  try {
-    // Fire-and-forget so window.open still runs inside the tap gesture.
-    navigator.clipboard?.writeText(message).catch(() => {});
-    copied = !!navigator.clipboard;
-  } catch {
-    copied = false;
-  }
-  window.open(messengerUrl, '_blank', 'noopener');
-  return copied;
 }
 
 export async function copyMessage(message: string): Promise<boolean> {

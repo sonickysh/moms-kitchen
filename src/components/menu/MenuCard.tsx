@@ -1,17 +1,14 @@
 import { useState } from 'react';
 import type { Item } from '../../types/menu';
 import { formatPrice } from '../../lib/format';
-import {
-  buildOrderMessage,
-  buildAskMessage,
-  openMessengerWith,
-  copyMessage,
-} from '../../lib/messenger';
+import { buildOrderMessage, buildAskMessage, copyMessage } from '../../lib/messenger';
+import OrderSheet from '../order/OrderSheet';
 
 export default function MenuCard({ item }: { item: Item }) {
   const [variantId, setVariantId] = useState(item.variants?.[0]?.id);
   const [sizeIdx, setSizeIdx] = useState(0);
-  const [toast, setToast] = useState('');
+  const [sheetOpen, setSheetOpen] = useState(false);
+  const [copied, setCopied] = useState(false);
 
   const variant = item.variants?.find((v) => v.id === variantId);
   const sizes = variant?.sizes ?? item.sizes ?? [];
@@ -25,24 +22,19 @@ export default function MenuCard({ item }: { item: Item }) {
     ? buildOrderMessage(item, variant, size)
     : buildAskMessage(item);
 
-  function flash(text: string) {
-    setToast(text);
-    window.setTimeout(() => setToast(''), 3000);
-  }
-
-  function handleOrder() {
-    const copied = openMessengerWith(message);
-    flash(copied ? 'Message copied. Paste it in the chat.' : 'Opening Messenger…');
-  }
-
-  async function handleCopy() {
+  async function handleOrder() {
+    // Copy first, inside the tap, then show the sheet.
     const ok = await copyMessage(message);
-    flash(ok ? 'Message copied. Paste it in the chat.' : 'Could not copy. Please type your order.');
+    setCopied(ok);
+    setSheetOpen(true);
   }
 
   return (
-    <article className="flex h-full flex-col overflow-hidden rounded-card bg-white shadow-sm ring-1 ring-ink/10">
-      <div className="relative aspect-square shrink-0 min-h-0 overflow-hidden bg-calamansi/20">
+    <article
+      id={item.id}
+      className="flex h-full scroll-mt-32 flex-col overflow-hidden rounded-card bg-white shadow-sm ring-1 ring-ink/10"
+    >
+      <div className="relative aspect-square shrink-0 bg-calamansi/20">
         {photo ? (
           <img
             key={photo}
@@ -51,7 +43,7 @@ export default function MenuCard({ item }: { item: Item }) {
             loading="lazy"
             className="h-full w-full object-cover"
             style={{ objectPosition: '50% 35%' }}
-           />
+          />
         ) : (
           <div className="flex h-full items-center justify-center text-sm text-ink/50">
             Photo coming soon
@@ -137,18 +129,12 @@ export default function MenuCard({ item }: { item: Item }) {
           >
             {item.available ? 'Order this on Messenger' : 'Ask availability'}
           </button>
-          <button
-            type="button"
-            onClick={handleCopy}
-            className="min-h-11 rounded-xl text-sm font-semibold text-brand underline"
-          >
-            Copy order message
-          </button>
-          <p role="status" aria-live="polite" className="min-h-4 text-center text-xs font-semibold text-leaf">
-            {toast}
-          </p>
         </div>
       </div>
+
+      {sheetOpen && (
+        <OrderSheet message={message} copied={copied} onClose={() => setSheetOpen(false)} />
+      )}
     </article>
   );
 }

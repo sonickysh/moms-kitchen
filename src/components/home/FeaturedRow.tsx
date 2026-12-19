@@ -41,12 +41,13 @@ export default function FeaturedRow() {
 
       <ul className="-mx-4 mt-4 flex snap-x snap-mandatory items-stretch gap-4 overflow-x-auto scroll-pl-4 px-4 pb-4">
         {featured.map((item) => {
+          // Item photo first, then the first flavor's photo (e.g. Puto).
           const photo = item.images[0] ?? item.variants?.[0]?.image;
 
           return (
             <li key={item.id} className="flex w-60 shrink-0 snap-start">
               <Link
-                to="/menu"
+                to={`/menu#${item.id}`}
                 aria-label={`${item.name}, view on the menu`}
                 className="flex h-full w-full flex-col overflow-hidden rounded-card bg-white shadow-sm ring-1 ring-ink/10 transition-shadow active:shadow-md"
               >
@@ -54,9 +55,7 @@ export default function FeaturedRow() {
 
                 <div className="p-4">
                   <h3 className="text-lg font-bold">{item.name}</h3>
-                  <p className="mt-1 line-clamp-2 text-sm text-ink/80">
-                    {item.description}
-                  </p>
+                  <p className="mt-1 line-clamp-2 text-sm text-ink/80">{item.description}</p>
                 </div>
               </Link>
             </li>
